@@ -1,0 +1,41 @@
+# RStudio files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Large data files
+*.tif
+*.grd
+*.gri
+*.nc
+*.hdf
+
+# Raw external data (user downloads)
+data/external/**
+!data/external/.gitkeep
+
+# Output files (generated)
+output/**
+!output/.gitkeep
+!output/maxent/.gitkeep
+!output/ensemble/.gitkeep
+!output/validation/.gitkeep
+
+# Figures (generated)
+figures/*.png
+figures/*.pdf
+figures/*.jpg
+
+# Reports (generated)
+reports/*.html
+reports/*.pdf
+reports/*.docx
+
+# Java
+*.jar
+!maxent.jar
+
+# OS files
+.DS_Store
+Thumbs.db
